@@ -1,0 +1,60 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Huanghe Zhang": {}
+  },
+  "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001752",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001752",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "91.09 MB (265 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".tsv"
+  ],
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, wrist flexion and extension, and wrist ulnar and radial deviation. Signals were recorded at 1000 Hz from biceps, triceps, and four forearm muscles, and are provided in BIDS format as 24-bit BDF files with event annotations.",
+  "methods_description": "Six sEMG channels (biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis, flexor carpi ulnaris) were sampled at 1000 Hz in microvolts. Each recording contains 20 seconds of data made up of five 4-second action segments. The source CSV files were converted to 24-bit BDF without filtering, resampling, or re-referencing.",
+  "keywords": [
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "sEMG"
+    },
+    {
+      "term": "upper limb"
+    },
+    {
+      "term": "gesture recognition"
+    },
+    {
+      "term": "hand gestures"
+    },
+    {
+      "term": "wrist movement"
+    }
+  ],
+  "source_hash": "23500e8a2af3dd09c6a686fde62940372fca44e3cf71c96f560851d683679b80"
+}
