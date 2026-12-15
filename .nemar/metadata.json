@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
-  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, wrist flexion and extension, and wrist ulnar and radial deviation. It supports research on gesture recognition and myoelectric control. The data are converted to BIDS with 24-bit BDF files sampled at 1000 Hz.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz from six upper-limb muscles: biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis and flexor carpi ulnaris. Each recording contains 20 seconds of data, made up of five 4-second action segments. The source CSV files were converted to 24-bit BDF without filtering, resampling or re-referencing, and the conversion was verified by round trip.",
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset from 24 healthy participants performing eight upper-limb actions, including hand opening and closing, elbow flexion and extension, and wrist extension, flexion, ulnar deviation and radial deviation. The BIDS version holds 264 recordings (about 1.47 hours) sampled at 1000 Hz from muscles of the upper arm and forearm. It is suited to developing and evaluating gesture recognition and myoelectric control methods.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz from six muscles: biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis and flexor carpi ulnaris. Each recording contains 20 seconds of data, made up of five 4-second action segments. The source CSV files were converted to 24-bit BDF without filtering, resampling or re-referencing, and the conversion was round-trip verified.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "myoelectric control"
     },
     {
-      "term": "hand gestures"
+      "term": "hand and wrist movements"
     }
   ],
   "related_identifiers": [
@@ -53,8 +53,10 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
+    ".md",
     ".tsv"
   ],
-  "source_hash": "b1488145352db7fb90c47ee7fcfc05aa03688b936bf9f27d9bfe7a9bf26b033e"
+  "source_hash": "95eb75191bbb258bed003122c34ce77b2d7b5e082a6b6c1510be6d2d6310e038"
 }
