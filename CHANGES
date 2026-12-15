@@ -1,0 +1,2 @@
+1.0.0 2026-12-15
+  - NEMAR BIDS conversion of HuangheZhang/UpperMyo commit 841e8f6df7fe50ba6ac04a102943a4cd6fea845d (https://github.com/HuangheZhang/UpperMyo/tree/841e8f6df7fe50ba6ac04a102943a4cd6fea845d): 264 EMG recordings from 24 participants, 1.47 h, CC-BY-4.0, source CSVs decoded to BDF without filtering.

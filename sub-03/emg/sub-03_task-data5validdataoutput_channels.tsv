@@ -1,0 +1,7 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+channel1	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+channel2	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+channel3	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+channel4	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+channel5	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a
+channel6	EMG	µV	0.0	500.0	ElectroMyoGram	1000.0	good	n/a

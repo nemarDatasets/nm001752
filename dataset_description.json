@@ -1,0 +1,18 @@
+{
+  "Name": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Huanghe Zhang"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "https://github.com/HuangheZhang/UpperMyo/tree/841e8f6df7fe50ba6ac04a102943a4cd6fea845d",
+      "URL": "https://github.com/HuangheZhang/UpperMyo/tree/841e8f6df7fe50ba6ac04a102943a4cd6fea845d",
+      "Version": "841e8f6df7fe50ba6ac04a102943a4cd6fea845d"
+    }
+  ],
+  "ReferencesAndLinks": [],
+  "Version": "1.0.0"
+}
