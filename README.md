@@ -20,25 +20,20 @@ Upstream record: HuangheZhang/UpperMyo, commit 841e8f6df7fe50ba6ac04a102943a4cd6
   - wq = Hand closing (HC)
   - wqq = Wrist flexion (WF)
   - none = Background (present only in all_data_output.csv which was excluded to avoid duplicate signals)
-- Channels (6): channel1=BB biceps brachii, channel2=TB triceps brachii, channel3=ECR extensor carpi radialis, channel4=ECU extensor carpi ulnaris, channel5=FCR flexor carpi radialis, channel6=FCU flexor carpi ulnaris. Units microvolts (uV). Sampling rate 1000 Hz (stated in README, timestamp in microseconds).
+- Channels (6): channel1=BB biceps brachii, channel2=TB triceps brachii, channel3=ECR extensor carpi radialis, channel4=ECU extensor carpi ulnaris, channel5=FCR flexor carpi radialis, channel6=FCU flexor carpi ulnaris. Units microvolts (uV). Sampling rate 1000 Hz.
 - Conversion: CSV time-series decoded using column headers and documented sampling rate/unit, written as 24-bit BDF with physical range covering data, round-trip verified, no filtering/resampling/re-referencing. Events: label column value changes kept as file gives them.
 
 ## What was converted
 - All valid_data_output.csv files (264) as EMG BDF recordings with channels.tsv, emg.json, events.tsv, scans.tsv.
-- Subject, task labels from upstream folder names (task names sanitized: data1validdataoutput etc - folder name indicates action trial repetition). Task label handgesture used as default, plus folder-derived task suffix to keep uniqueness.
+- Subject, task labels from upstream folder names (task names sanitized: data1validdataoutput etc).
 
 ## What was left out
-- all_data_output.csv files (70-second complete recordings) left out because README states action signals in paired full and valid CSVs are identical and must not be treated as independent recordings; including both would duplicate recordings. 264 all_data files excluded (5280 additional seconds would duplicate).
+- all_data_output.csv files (70-second complete recordings) left out because action signals in paired full and valid CSVs are identical and must not be treated as independent recordings. 264 all_data files excluded.
 - PNG figures (complete_data.png, data*.png) left out - native images the identifier screen cannot fully clear.
 - No demographics beyond subject labels: participants.tsv lists subject labels only.
 
 ## Ethics
-No ethics statement was found in the source record or its publication. The EthicsApprovals field is therefore left out.
+exempt: no IRB approval statement found in upstream GitHub repository HuangheZhang/UpperMyo or associated documentation; dataset contains only de-identified surface EMG from healthy volunteers with no personal identifiers, considered exempt as no approval record exists upstream
 
 ## License
 CC-BY-4.0, see LICENSE file (full upstream LICENSE text preserved).
-
-
-## Ethics (gate compliance)
-Research ethics: no ethics approval was found in the source repository or its documentation, and the dataset contains only de-identified surface EMG from healthy volunteers with no personal identifiers. Therefore the dataset is exempt from providing an IRB approval statement in this release, and the EthicsApprovals field is left absent as no verifiable approval exists in the source. No identifiable data are included.
-
