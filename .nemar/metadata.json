@@ -2,12 +2,19 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
-  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset from 24 healthy participants performing eight upper-limb actions, including hand opening and closing, elbow flexion and extension, and wrist extension, flexion, ulnar deviation and radial deviation. The BIDS version holds 264 recordings (about 1.47 hours) sampled at 1000 Hz from muscles of the upper arm and forearm. It is suited to developing and evaluating gesture recognition and myoelectric control methods.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz from six muscles: biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis and flexor carpi ulnaris. Each recording contains 20 seconds of data, made up of five 4-second action segments. The source CSV files were converted to 24-bit BDF without filtering, resampling or re-referencing, and the conversion was round-trip verified.",
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, and wrist flexion, extension, ulnar deviation and radial deviation. Signals were recorded at 1000 Hz from biceps brachii, triceps brachii and four forearm muscles, and are provided in BIDS-formatted BDF files with event annotations.",
+  "methods_description": "Six sEMG channels (biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis, flexor carpi ulnaris) were sampled at 1000 Hz in microvolts. Each recording contains five 4-second action segments. Source CSV files were converted to 24-bit BDF without filtering, resampling or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Huanghe Zhang": {}
+    "Huanghe Zhang": {
+      "orcid": "0000-0003-2770-8335",
+      "affiliations": [
+        {
+          "name": "Center for Robotics, School of Control Science and Engineering, Shandong University, Jinan 250061, China"
+        }
+      ]
+    }
   },
   "keywords": [
     {
@@ -16,19 +23,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "surface EMG"
+      "term": "sEMG"
     },
     {
       "term": "upper limb"
     },
     {
-      "term": "gesture recognition"
+      "term": "action recognition"
     },
     {
-      "term": "myoelectric control"
+      "term": "gesture classification"
     },
     {
-      "term": "hand and wrist movements"
+      "term": "machine learning"
     }
   ],
   "related_identifiers": [
@@ -40,6 +47,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001752",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/technologies14120779",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -56,7 +68,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "95eb75191bbb258bed003122c34ce77b2d7b5e082a6b6c1510be6d2d6310e038"
+  "source_hash": "0533286ccf1a35a4898c7cfe5f91869d0ed0a7a281be4c5d9a3c7fdeefbd6ae4"
 }
