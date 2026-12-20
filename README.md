@@ -24,7 +24,7 @@ Upstream record: HuangheZhang/UpperMyo, commit 841e8f6df7fe50ba6ac04a102943a4cd6
 - Conversion: CSV time-series decoded using column headers and documented sampling rate/unit, written as 24-bit BDF with physical range covering data, round-trip verified, no filtering/resampling/re-referencing. Events: label column value changes kept as file gives them.
 
 ## What was converted
-- All valid_data_output.csv files (264) as EMG BDF recordings with channels.tsv, emg.json, events.tsv, scans.tsv.
+- All valid_data_output.csv files (264) as EMG BDF recordings with `*_channels.tsv`, `*_emg.json`, `*_events.tsv`, and `*_events.json` in `sub-*/emg/`, plus per-subject `sub-*_scans.tsv` at each subject root.
 - Subject, task labels from upstream folder names (task names sanitized: data1validdataoutput etc).
 
 ## What was left out
@@ -40,6 +40,7 @@ CC-BY-4.0, see LICENSE file (official CC-BY-4.0 legal code).
 
 ## File Layout
 
-- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata.
-- `sub-01/`..`sub-24/emg/`: 264 BDF surface EMG recordings (`*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.tsv`, `*_scans.tsv`).
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-01/sub-01_scans.tsv`..`sub-24/sub-24_scans.tsv`: Per-subject scan inventories at each subject root directory.
+- `sub-01/emg/`..`sub-24/emg/`: 264 BDF surface EMG recordings (`*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.tsv`, `*_events.json`).
 - `derivatives/neuralreport/`: Quality-control report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).

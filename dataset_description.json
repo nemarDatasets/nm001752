@@ -4,6 +4,13 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
+    "Jiaxian Li",
+    "Huayue Liu",
+    "Xiangyang Li",
+    "Zhuofan Li",
+    "Fan Zhou",
+    "Dongdong Gao",
+    "Jiang Wu",
     "Huanghe Zhang"
   ],
   "SourceDatasets": [
@@ -15,7 +22,7 @@
   "ReferencesAndLinks": [
     "https://doi.org/10.3390/technologies14120779"
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "EthicsApprovals": [
     "The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of Shandong University (approval number: IRB-SBMS-SDU(L)2025-01-3), with informed consent obtained from all participants (Li et al., 2026, Technologies, https://doi.org/10.3390/technologies14120779)."
   ]
