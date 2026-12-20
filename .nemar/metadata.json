@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
-  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset with 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, and wrist flexion, extension, ulnar deviation and radial deviation. Signals were recorded from six upper-arm and forearm muscles at 1000 Hz, totalling about 1.47 hours. The data are intended for action recognition, temporal classification and cross-dataset transfer studies.",
-  "methods_description": "Surface EMG was recorded at 1000 Hz from six muscles: biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis and flexor carpi ulnaris. Each recording contains 20 seconds of data made up of five 4-second action segments. For BIDS, the source CSV files were converted to 24-bit BDF with no filtering, resampling or re-referencing.",
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. Signals were recorded at 1000 Hz from biceps brachii, triceps brachii, and four forearm muscles, and converted to BIDS with BDF files and event annotations. The dataset supports action recognition, temporal classification, and cross-dataset transfer research.",
+  "methods_description": "Six sEMG channels (biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis, flexor carpi ulnaris) were sampled at 1000 Hz in microvolts. Each recording contains five 4-second action segments for eight actions: hand opening, hand closing, elbow flexion, elbow extension, wrist flexion, wrist extension, ulnar deviation, and radial deviation. Source CSV files were converted to 24-bit BDF with no filtering, resampling, or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,7 +14,21 @@
           "name": "Center for Robotics, School of Control Science and Engineering, Shandong University, Jinan 250061, China"
         }
       ]
-    }
+    },
+    "Jiaxian Li": {},
+    "Huayue Liu": {},
+    "Xiangyang Li": {},
+    "Zhuofan Li": {
+      "orcid": "0009-0000-4345-852X",
+      "affiliations": [
+        {
+          "name": "Center for Robotics, School of Control Science and Engineering, Shandong University, Jinan 250061, China"
+        }
+      ]
+    },
+    "Fan Zhou": {},
+    "Dongdong Gao": {},
+    "Jiang Wu": {}
   },
   "keywords": [
     {
@@ -23,25 +37,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "Upper Extremity",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
-    },
-    {
-      "term": "Machine Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
-    },
-    {
-      "term": "Gestures",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005819"
-    },
-    {
       "term": "sEMG"
     },
     {
+      "term": "upper limb"
+    },
+    {
       "term": "action recognition"
+    },
+    {
+      "term": "gesture classification"
+    },
+    {
+      "term": "machine learning"
     }
   ],
   "related_identifiers": [
@@ -77,5 +85,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "911d65d5a81ee9543f53bc15242059736d2dbc8c27fd588929ccb9ad2e9d92fc"
+  "source_hash": "350954b9757cca8fbc46259076a570645f12dc2f9978fa362e23aafe927e7eb3"
 }
