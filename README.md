@@ -33,7 +33,13 @@ Upstream record: HuangheZhang/UpperMyo, commit 841e8f6df7fe50ba6ac04a102943a4cd6
 - No demographics beyond subject labels: participants.tsv lists subject labels only.
 
 ## Ethics
-exempt: no IRB approval statement found in upstream GitHub repository HuangheZhang/UpperMyo or associated documentation; dataset contains only de-identified surface EMG from healthy volunteers with no personal identifiers, considered exempt as no approval record exists upstream
+The study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board of Shandong University (approval number: IRB-SBMS-SDU(L)2025-01-3), with informed consent obtained from all participants (Li et al., 2026, Technologies, https://doi.org/10.3390/technologies14120779).
 
 ## License
-CC-BY-4.0, see LICENSE file (full upstream LICENSE text preserved).
+CC-BY-4.0, see LICENSE file (official CC-BY-4.0 legal code).
+
+## File Layout
+
+- , , , , , : BIDS root metadata.
+- ..: 264 BDF surface EMG recordings (, , , , ).
+- : Quality-control report and summary.

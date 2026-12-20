@@ -1,3 +1,6 @@
-1.0.0 2026-12-15
+1.0.1	2026-12-20
+  - Replace exempt ethics entry with verbatim Shandong University IRB approval (IRB-SBMS-SDU(L)2025-01-3) and informed consent from the original UpperMyo paper (https://doi.org/10.3390/technologies14120779), add paper DOI to ReferencesAndLinks, write official NEMAR CC-BY-4.0 LICENSE file, and add File Layout section to README.md.
+
+1.0.0	2026-12-15
   - NEMAR BIDS conversion of HuangheZhang/UpperMyo commit 841e8f6df7fe50ba6ac04a102943a4cd6fea845d (https://github.com/HuangheZhang/UpperMyo/tree/841e8f6df7fe50ba6ac04a102943a4cd6fea845d): 264 EMG recordings from 24 participants, 1.47 h, CC-BY-4.0, source CSVs decoded to BDF without filtering.
   - Fixes: added derivatives/neuralreport 4-file QC report (README.md, dataset_description.json, report.html, summary.json), normalized README.md (removed bare README), set exempt ethics (no upstream approval), ensured .gitattributes has derivatives/neuralreport/** annex.largefiles=nothing, Version 1.0.0.
