@@ -40,6 +40,6 @@ CC-BY-4.0, see LICENSE file (official CC-BY-4.0 legal code).
 
 ## File Layout
 
-- , , , , , : BIDS root metadata.
-- ..: 264 BDF surface EMG recordings (, , , , ).
-- : Quality-control report and summary.
+- `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `README.md`, `LICENSE`: BIDS root metadata.
+- `sub-01/`..`sub-24/emg/`: 264 BDF surface EMG recordings (`*_emg.bdf`, `*_emg.json`, `*_channels.tsv`, `*_events.tsv`, `*_scans.tsv`).
+- `derivatives/neuralreport/`: Quality-control report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
