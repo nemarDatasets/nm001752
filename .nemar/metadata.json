@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
-  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, and wrist flexion, extension, ulnar deviation and radial deviation. Signals were recorded at 1000 Hz from biceps brachii, triceps brachii and four forearm muscles, and are provided in BIDS-formatted BDF files with event annotations.",
-  "methods_description": "Six sEMG channels (biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis, flexor carpi ulnaris) were sampled at 1000 Hz in microvolts. Each recording contains five 4-second action segments. Source CSV files were converted to 24-bit BDF without filtering, resampling or re-referencing.",
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset with 264 recordings from 24 participants performing eight upper-limb actions. The actions are hand opening and closing, elbow flexion and extension, and wrist flexion, extension, ulnar deviation and radial deviation. Signals were recorded from six upper-arm and forearm muscles at 1000 Hz, totalling about 1.47 hours. The data are intended for action recognition, temporal classification and cross-dataset transfer studies.",
+  "methods_description": "Surface EMG was recorded at 1000 Hz from six muscles: biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis and flexor carpi ulnaris. Each recording contains 20 seconds of data made up of five 4-second action segments. For BIDS, the source CSV files were converted to 24-bit BDF with no filtering, resampling or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,19 +23,25 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
+      "term": "Upper Extremity",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
+    },
+    {
+      "term": "Machine Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000069550"
+    },
+    {
+      "term": "Gestures",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005819"
+    },
+    {
       "term": "sEMG"
     },
     {
-      "term": "upper limb"
-    },
-    {
       "term": "action recognition"
-    },
-    {
-      "term": "gesture classification"
-    },
-    {
-      "term": "machine learning"
     }
   ],
   "related_identifiers": [
@@ -71,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "0533286ccf1a35a4898c7cfe5f91869d0ed0a7a281be4c5d9a3c7fdeefbd6ae4"
+  "source_hash": "911d65d5a81ee9543f53bc15242059736d2dbc8c27fd588929ccb9ad2e9d92fc"
 }
