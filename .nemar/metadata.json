@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HuangheZhang/UpperMyo (Zhang et al., 2026)",
-  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. Signals were recorded at 1000 Hz from biceps brachii, triceps brachii, and four forearm muscles, and converted to BIDS with BDF files and event annotations. The dataset supports action recognition, temporal classification, and cross-dataset transfer research.",
-  "methods_description": "Six sEMG channels (biceps brachii, triceps brachii, extensor carpi radialis, extensor carpi ulnaris, flexor carpi radialis, flexor carpi ulnaris) were sampled at 1000 Hz in microvolts. Each recording contains five 4-second action segments for eight actions: hand opening, hand closing, elbow flexion, elbow extension, wrist flexion, wrist extension, ulnar deviation, and radial deviation. Source CSV files were converted to 24-bit BDF with no filtering, resampling, or re-referencing.",
+  "description": "UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset comprising 264 recordings from 24 participants performing eight upper-limb actions. Signals were recorded at 1000 Hz from biceps brachii, triceps brachii, and four forearm muscles. The data support action recognition, temporal classification, and cross-dataset transfer evaluations with machine learning.",
+  "methods_description": "Six-channel sEMG was recorded at 1000 Hz from BB, TB, ECR, ECU, FCR and FCU muscles. Each recording contains five 4-second action segments for eight actions (hand opening/closing, elbow flexion/extension, wrist extension/flexion, ulnar and radial deviation). Source CSV files were converted to 24-bit BDF without filtering, resampling, or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -40,7 +40,10 @@
       "term": "sEMG"
     },
     {
-      "term": "upper limb"
+      "term": "Upper Extremity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D034941"
     },
     {
       "term": "action recognition"
@@ -85,5 +88,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "350954b9757cca8fbc46259076a570645f12dc2f9978fa362e23aafe927e7eb3"
+  "source_hash": "bc2430804d9c27828fceb76ff523bb1c3553e22fd3c5dc7aa75213d0304bd4f0"
 }
