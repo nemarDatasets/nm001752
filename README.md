@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001752-blue)](https://doi.org/10.82901/nemar.nm001752)
+
 # HuangheZhang/UpperMyo (Zhang et al., 2026)
 
 UpperMyo is a six-channel upper-limb surface electromyography (sEMG) dataset containing 264 recordings from 24 participants, covering eight upper-limb actions.
